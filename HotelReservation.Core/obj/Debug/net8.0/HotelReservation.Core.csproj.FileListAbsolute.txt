@@ -1,0 +1,11 @@
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\bin\Debug\net8.0\HotelReservation.Core.deps.json
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\bin\Debug\net8.0\HotelReservation.Core.dll
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\bin\Debug\net8.0\HotelReservation.Core.pdb
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\obj\Debug\net8.0\HotelReservation.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\obj\Debug\net8.0\HotelReservation.Core.AssemblyInfoInputs.cache
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\obj\Debug\net8.0\HotelReservation.Core.AssemblyInfo.cs
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\obj\Debug\net8.0\HotelReservation.Core.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\obj\Debug\net8.0\HotelReservation.Core.dll
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\obj\Debug\net8.0\refint\HotelReservation.Core.dll
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\obj\Debug\net8.0\HotelReservation.Core.pdb
+C:\Users\lenovo\Pictures\analyse des donner\HotelReservation\src\HotelReservation.Core\obj\Debug\net8.0\ref\HotelReservation.Core.dll
